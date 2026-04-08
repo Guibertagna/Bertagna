@@ -1,0 +1,63 @@
+@font-face {
+    font-family: 'joystix monospace';
+    src: url('../fonts/joystix monospace.otf') format('opentype');
+}
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+body{
+    background: #2c3641;
+    color: #ffffff;
+}
+.fontJoystix {
+    font-family: 'joystix monospace';
+}
+p{
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    align-items: start;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+.mainContent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    justify-content: center;
+    height: 100vh;
+}
+
+.thirdText{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+}
+.socialLinks {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    font-size: 1.125rem;
+}
+.socialLinks a {
+    color: #7eb8ff;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.socialLinks a:hover {
+    color: #b8d9ff;
+}
+.socialLinksSep {
+    color: rgba(255, 255, 255, 0.45);
+    user-select: none;
+}
